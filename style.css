@@ -62,13 +62,13 @@ body {
 
 /* Hero Section */
 .hero {
-    height: 100vh;
+    min-height: calc(100vh - 190px);
     display: flex;
     align-items: center;
     justify-content: center;
     text-align: center;
-    padding: 0 20px;
-    background: linear-gradient(rgba(11,15,25,0.8), rgba(11,15,25,0.95)), url('hero-bg.jpg') center/cover no-repeat;
+    padding: 110px 20px 60px;
+    background: linear-gradient(rgba(11,15,25,0.85), rgba(11,15,25,0.98));
 }
 
 .hero-content h1 {
